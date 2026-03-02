@@ -1,0 +1,12 @@
+[
+  {
+    "id": 1,
+    "title": "Learn Go",
+    "completed": false
+  },
+  {
+    "id": 2,
+    "title": "Build CLI",
+    "completed": false
+  }
+]
